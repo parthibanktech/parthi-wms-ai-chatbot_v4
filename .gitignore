@@ -1,0 +1,2 @@
+# Streamlit secrets (keep safe, don’t push to GitHub)
+.streamlit/secrets.toml
